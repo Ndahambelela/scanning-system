@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Application specific
+static/license_photos/*
+!static/license_photos/.gitkeep
+static/signatures/*
+!static/signatures/.gitkeep
+static/officer_photos/*
+!static/officer_photos/.gitkeep
+static/qrcodes/*
+!static/qrcodes/.gitkeep
+static/barcodes/*
+!static/barcodes/.gitkeep
+
+# SSL certificates
+*.pem
+*.crt
+*.key
+cert.pem
+key.pem
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+test_*.png

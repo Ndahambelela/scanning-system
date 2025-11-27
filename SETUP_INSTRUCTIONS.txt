@@ -1,0 +1,140 @@
+================================================================================
+                    CITY POLICE SYSTEM - HTTPS SETUP
+                          Quick Start Guide
+================================================================================
+
+🔒 YOUR APPLICATION IS NOW CONFIGURED FOR HTTPS!
+
+================================================================================
+                         OPTION 1: AUTOMATED SETUP
+                            (RECOMMENDED)
+================================================================================
+
+1. Right-click on: setup_https.bat
+2. Select: "Run as administrator"
+3. Wait for completion
+4. Run: python city_police_web.py
+5. Access: https://localhost:5001
+
+================================================================================
+                         OPTION 2: MANUAL SETUP
+================================================================================
+
+Step 1: Install Package
+------------------------
+pip install pyopenssl
+
+Step 2: Generate Certificates
+------------------------------
+python generate_ssl_cert.py
+
+Step 3: Configure Firewall
+---------------------------
+Right-click allow_firewall.bat → Run as administrator
+
+Step 4: Start Server
+--------------------
+python city_police_web.py
+
+================================================================================
+                         ACCESSING THE APPLICATION
+================================================================================
+
+From This Computer:
+-------------------
+https://localhost:5001
+
+From Other Devices (Network):
+------------------------------
+https://192.168.x.x:5001
+(Use the IP address shown in the server console)
+
+================================================================================
+                         BROWSER SECURITY WARNING
+================================================================================
+
+⚠️  You will see a security warning - THIS IS NORMAL!
+
+The certificate is self-signed, which is safe for internal use.
+
+How to Proceed:
+---------------
+Chrome/Edge:  Click "Advanced" → "Proceed to localhost"
+Firefox:      Click "Advanced" → "Accept the Risk and Continue"
+Safari:       Click "Show Details" → "visit this website"
+
+================================================================================
+                         DEFAULT LOGIN CREDENTIALS
+================================================================================
+
+Username: admin  (or citypolice)
+Password: admin123
+
+⚠️  IMPORTANT: Change the password after first login!
+
+================================================================================
+                         TROUBLESHOOTING
+================================================================================
+
+Problem: Can't access from network
+Solution: 
+  1. Run allow_firewall.bat as Administrator
+  2. Ensure devices on same WiFi network
+  3. Use https:// (not http://)
+
+Problem: Certificate not found
+Solution: 
+  Run: python generate_ssl_cert.py
+
+Problem: Module not found
+Solution: 
+  Run: pip install pyopenssl
+
+================================================================================
+                         FILES CREATED
+================================================================================
+
+✓ setup_https.bat          - Automated setup script
+✓ generate_ssl_cert.py     - Certificate generator
+✓ allow_firewall.bat       - Firewall configuration
+✓ README_HTTPS.md          - Quick reference guide
+✓ HTTPS_SETUP_GUIDE.md     - Detailed documentation
+
+After running setup:
+✓ certs/cert.pem           - SSL certificate
+✓ certs/key.pem            - Private key
+
+================================================================================
+                         WHAT CHANGED?
+================================================================================
+
+✓ Flask configured to use HTTPS
+✓ Session cookies require secure connection
+✓ Server auto-detects SSL certificates
+✓ Falls back to HTTP if no certificates found
+✓ Network access fully supported
+
+================================================================================
+                         NEXT STEPS
+================================================================================
+
+1. [ ] Run setup_https.bat as Administrator
+2. [ ] Start server: python city_police_web.py
+3. [ ] Access: https://localhost:5001
+4. [ ] Accept browser security warning
+5. [ ] Login with default credentials
+6. [ ] Test from another device on network
+
+================================================================================
+                         NEED HELP?
+================================================================================
+
+📖 Quick Reference:    README_HTTPS.md
+📖 Detailed Guide:     HTTPS_SETUP_GUIDE.md
+📖 Network Setup:      NETWORK_ACCESS_GUIDE.md
+
+================================================================================
+
+🎉 Your City Police System is ready for secure HTTPS access!
+
+================================================================================
